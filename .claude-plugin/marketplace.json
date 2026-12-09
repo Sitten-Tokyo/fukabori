@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "fukabori",
+  "description": "fukabori のマーケットプレイス",
+  "owner": {
+    "name": "Sitten-Tokyo"
+  },
+  "plugins": [
+    {
+      "name": "fukabori",
+      "description": "知らない分野を、原文にたどりつくまで掘るスキル",
+      "author": {
+        "name": "Sitten-Tokyo"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Sitten-Tokyo/fukabori",
+      "repository": "https://github.com/Sitten-Tokyo/fukabori",
+      "license": "MIT OR Apache-2.0"
+    }
+  ]
+}

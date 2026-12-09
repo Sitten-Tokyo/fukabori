@@ -1,0 +1,21 @@
+{
+  "name": "fukabori",
+  "version": "0.1.0",
+  "description": "知らない分野を、原文にたどりつくまで掘るスキル。論点ごとにサブエージェントを並列に走らせて多角的に調べる",
+  "skills": "./skills/",
+  "author": {
+    "name": "Sitten-Tokyo",
+    "url": "https://github.com/Sitten-Tokyo"
+  },
+  "homepage": "https://github.com/Sitten-Tokyo/fukabori",
+  "repository": "https://github.com/Sitten-Tokyo/fukabori",
+  "license": "MIT OR Apache-2.0",
+  "keywords": [
+    "research",
+    "information-seeking",
+    "literature-review",
+    "source-discovery",
+    "deep-research",
+    "multi-agent"
+  ]
+}

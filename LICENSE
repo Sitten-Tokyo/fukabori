@@ -1,0 +1,9 @@
+fukabori is dual-licensed under either of the following, at your option:
+
+- Apache License, Version 2.0 (see LICENSE-APACHE)
+- MIT License (see LICENSE-MIT)
+
+fukabori is derived from imozuru (https://github.com/MaryCache/imozuru, MIT)
+and adapts the deep-research workflow from google-gemini/demolab
+(https://github.com/google-gemini/demolab, Apache-2.0).
+See THIRD_PARTY_NOTICES.md for the full attribution.
